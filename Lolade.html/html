@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>karl Travel Agency Page.</title>
+    <meta name="description" content="Travel to different part of the world with ease"/>
+</head>
+<body>
+    <h1>Karl Travel Agency Page</h1>
+    <p>Welcome to Karl Travel Agency Page! We are your trusted partner in creating unforgettable travel experiences. Whether you're dreaming of a relaxing beach getaway, an adventurous mountain trek, a cultural city tour, or a romantic escape, Karl Travel Agency is here to make your travel dreams a reality. With our expert team of travel planners and our commitment to exceptional service, we are dedicated to crafting personalized itineraries that cater to your unique preferences and needs. Let us take care of the details while you focus on creating memories that will last a lifetime.</p>
+   <h2>Our Travel Destinations</h2>
+   <p>At Karl Travel Agency page,we believe that traveling is more than just moving from one place to another it's about creating memories,exploring new cultures,and experiencing the beauty of new places.Whether you are planning a relaxing vacation,an exciting adventure,a romantic gateway,or a business trip,we are here to make your journey smooth and enjoyable. </p>
+ <h2>Packages</h2>
+    <p>At Karl Travel Agency Page,we offer variety of travel packages designed to suite different travel needs and budgets.Our packages includes relaxing vacation trips,exciting adventure tours,cultural and educational travel as well as business and group travel arrangements.  </p>
+<ul>
+  <li> <a href="Group Travels">Group Travels</li></a>
+  <li> <a href="Private Tours">Private Tours</li></a>
+</ul>
+<h2>Top Itineraries</h2>
+<figure>
+   <a href="https://www.freecodecamp.org/learn" target="_blank">
+   <figcaption>Iran musieum</figcaption></a>
+   <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="a beautiful building"> 
+ </figure>
+ <figure>
+   <a href="https://www.freecodecamp.org/learn" target="_blank">
+   <figcaption>Mountains</figcaption></a>   
+   <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="mountains">   
+ </figure>
+<figure>
+  <a href="https://www.freecodecamp.org/learn" target="_blank">
+  <figcaption>Sea</figcaption></a>  
+   <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="Sea">         
+</figure>
+</body>
+</html>
+ 
+
